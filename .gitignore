@@ -7,4 +7,22 @@ wheels/
 *.egg-info
 
 # Virtual environments
-.venv
+.venv/
+env/
+venv/
+
+# macOS
+.DS_Store
+
+# Databases and local data
+data/
+*.db
+
+# Models and embeddings
+*.bin
+*.pt
+*.pkl
+
+# Logs
+*.log
+
